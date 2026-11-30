@@ -51,7 +51,7 @@
 
 
 
-<p align = "right"><b><i>Last updated</i></b>: <!-- LAST_UPDATED -->Nov 29, 2026<!-- END_LAST_UPDATED --></p>
+<p align = "right"><b><i>Last updated</i></b>: <!-- LAST_UPDATED -->Nov 30, 2026<!-- END_LAST_UPDATED --></p>
 
 
 | ![space-1.jpg](https://github.com/Tanu-N-Prabhu/Python/blob/master/Img/logo.jpg) | 
@@ -787,11 +787,11 @@ A curated selection of tutorials, insights, and guides on programming, software 
 
 ## 🔥 Trending Tech Topics (Auto-updated daily)
 <!-- START_TRENDING -->
-- [What If Every AI Model Was a Pokémon? I Built It.](https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl)
-- [30 minutes, they said 😅](https://dev.to/necoz/30-minutes-they-said-1h0h)
-- [One Developer, Five Roles](https://dev.to/thethirdcup/one-developer-five-roles-43id)
-- [Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.](https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5)
-- [I put a ghost on Kiro's Approve button](https://dev.to/aws-builders/i-put-a-ghost-on-kiros-approve-button-50l0)
+- [🍲 Welcome to the OSS Potluck Party! 🎉](https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl)
+- [🐾 DEV Pet Corner #8: Show Us Your Pets!](https://dev.to/hemapriya_kanagala/dev-pet-corner-8-show-us-your-pets-2gf0)
+- [A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent](https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e)
+- [No model grades the model. Then who grades the gate?](https://dev.to/nikolai_38/no-model-grades-the-model-then-who-grades-the-gate-i2c)
+- [A WebMCP Tool Is Registered but Failing: Debug the Contract in Chrome](https://dev.to/gde/a-webmcp-tool-is-registered-but-failing-debug-the-contract-in-chrome-187k)
 <!-- END_TRENDING -->
 
 ---
